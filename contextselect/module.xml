@@ -1,0 +1,22 @@
+<module>
+	<rawname>contextselect</rawname>
+	<name>Context Select (campo Context como desplegable)</name>
+	<version>1.0.0</version>
+	<publisher>Local</publisher>
+	<license>GPLv3+</license>
+	<licenselink>http://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+	<category>Internal</category>
+	<type>setup</type>
+	<description>Convierte el campo "Context" de la pestaña Advanced de extensiones/dispositivos/usuarios en un desplegable con opciones personalizadas. No modifica ningún archivo del core, por lo que sobrevive a las actualizaciones de FreePBX. Las opciones se editan en Contextselect.class.php.</description>
+	<changelog>*1.0.0* Versión inicial</changelog>
+	<depends>
+		<version>14.0.0</version>
+	</depends>
+	<supported>
+		<version>14.0</version>
+		<version>15.0</version>
+		<version>16.0</version>
+		<version>17.0</version>
+	</supported>
+	<menuitems></menuitems>
+</module>
