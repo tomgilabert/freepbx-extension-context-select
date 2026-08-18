@@ -22,10 +22,13 @@ class Contextselect extends \FreePBX_Helpers implements \BMO {
 	 * ============================================================
 	 */
 	private $contextOptions = array(
+		'nacionals-mobils',
+		'internes',
+		'cost',
+		'internacionals',
+		'super-cost-addicional',
 		'from-internal',
-		'from-pstn',
-		'mi-contexto-1',
-		'mi-contexto-2',
+		'noidentificat',
 	);
 
 	public function install() {
